@@ -9,8 +9,8 @@
 ## 1. Скачивание программы
 
 1. Откройте браузер **Firefox**.
-2. Перейдите на страницу релизов v2rayN: https://github.com/2dust/v2rayN/releases/tag/7.17.3
-3. Найдите и скачайте файл **v2rayN-linux-64.deb** (прямая ссылка: https://github.com/2dust/v2rayN/releases/download/7.17.3/v2rayN-linux-64.deb)
+2. Перейдите на страницу релизов v2rayN: [https://github.com/2dust/v2rayN/releases/tag/7.17.3](https://github.com/2dust/v2rayN/releases/tag/7.17.3)
+3. Найдите и скачайте файл **v2rayN-linux-64.deb** (прямая ссылка: [https://github.com/2dust/v2rayN/releases/download/7.17.3/v2rayN-linux-64.deb](https://github.com/2dust/v2rayN/releases/download/7.17.3/v2rayN-linux-64.deb))
 
 ## 2. Установка
 
@@ -46,7 +46,7 @@
 ## 6. Добавление группы подписки
 
 1. Скопируйте в буфер обмена следующий URL:  
-   `https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_VLESS_RUS.txt`
+   [https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_VLESS_RUS.txt](https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_VLESS_RUS.txt)
 2. Переключитесь в окно **v2rayN**.
 3. Нажмите **Ctrl+V** для вставки адреса подписки.
 4. В верхнем меню выберите **«Группа подписки»** → **«Обновить подписку без прокси»**.
@@ -94,7 +94,7 @@ VPN теперь включен, и трафик идёт через выбра�
 ## Как проверить, что VPN работает
 
 1. Откройте браузер и перейдите на заблокированный сайт (например, Instagram, Facebook, Twitter).
-2. Или проверьте свой IP-адрес на сайте https://2ip.ru/ — он должен показывать местоположение выбранного VPN-сервера, а не России.
+2. Или проверьте свой IP-адрес на сайте [https://2ip.ru/](https://2ip.ru/) — он должен показывать местоположение выбранного VPN-сервера, а не России.
 
 ---
 
@@ -120,7 +120,7 @@ VPN теперь включен, и трафик идёт через выбра�
 ### Вышла новая версия программы
 
 Если версия 7.17.3 устарела или ссылка не работает:
-1. Перейдите на главную страницу релизов: https://github.com/2dust/v2rayN/releases
+1. Перейдите на главную страницу релизов: [https://github.com/2dust/v2rayN/releases](https://github.com/2dust/v2rayN/releases)
 2. Найдите последнюю версию с файлом **v2rayN-linux-64.deb**.
 3. Скачайте её и установите по той же инструкции.
 
